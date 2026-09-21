@@ -8,3 +8,6 @@ data/imported/.cache/
 
 # Local editor/agent config, not part of the project
 .claude/
+# Local tooling, not part of the project
+.aw
+.aw_docs/
