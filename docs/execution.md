@@ -119,7 +119,7 @@ point and replaces `PLACEHOLDER_ROWS` in `timeline.js`.
 | 2.4 Minimap + era jumps | `117d43a` | all 7 eras land exactly on their bounds; 3 minimap drags track with zero unit error |
 | 2.5 Hover readout | `9e30226` | year badge, lane name and entry under the cursor |
 
-Chunk review: **approve, no blocking issues.** Three advisories taken in `a0b336b`.
+Chunk review: **approve, no blocking issues.** Three advisories taken in `10089c2`.
 
 ### Defects found in Phase 2
 
@@ -138,13 +138,13 @@ Chunk review: **approve, no blocking issues.** Three advisories taken in `a0b336
 
 | Slice | Save point | Entries |
 |---|---|---|
-| 3.0 `texts:` field + taxonomy duplicate guard | `638c8a0` | — |
-| 3.6 Science & Discovery | `54b041f` | 46 |
-| Philosophy & Ideas | `54b041f` | 44 |
-| 3.7 Disease and pandemics | `39dd0a5` | 19 |
-| 3.8 African history, slave trades, apartheid | `39dd0a5` | 31 |
-| 3.8 Independence | `39dd0a5` | 21 |
-| 3.9 The record gap | `7d2ea63` | 17 |
+| 3.0 `texts:` field + taxonomy duplicate guard | `b1c78fd` | — |
+| 3.6 Science & Discovery | `4a2aaed` | 46 |
+| Philosophy & Ideas | `4a2aaed` | 44 |
+| 3.7 Disease and pandemics | `e6acb19` | 19 |
+| 3.8 African history, slave trades, apartheid | `e6acb19` | 31 |
+| 3.8 Independence | `e6acb19` | 21 |
+| 3.9 The record gap | `63c7093` | 17 |
 
 **233 entries.** Lane coverage moved from four thin regional lanes to
 Africa 42, Science 46, Philosophy 44, India 32, Europe 16, West Asia 14.
